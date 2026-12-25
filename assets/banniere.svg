@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Gountande KOMBATE, data engineering, data science et IA appliquée">
+<rect width="1200" height="260" rx="14" fill="#0f172a"/>
+<g fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M790 196 L862 160 L934 172 L1006 112 L1078 126 L1150 62"/>
+<path d="M790 214 H1150" stroke="#334155"/>
+</g>
+<g fill="#0f172a" stroke="#22d3ee" stroke-width="3"><circle cx="862" cy="160" r="6"/><circle cx="934" cy="172" r="6"/><circle cx="1006" cy="112" r="6"/><circle cx="1078" cy="126" r="6"/></g>
+<circle cx="1150" cy="62" r="8" fill="#fb923c"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="56" y="112" font-size="50" font-weight="700" fill="#f8fafc">Gountande KOMBATE</text>
+<text x="56" y="158" font-size="26" fill="#22d3ee">Data engineering, data science et IA appliquée</text>
+<text x="56" y="200" font-size="21" fill="#cbd5e1">Master 2 IA &amp; Big Data, EPL / UTBM · Lomé, Togo</text>
+</g></svg>

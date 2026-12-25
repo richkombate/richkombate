@@ -1,68 +1,84 @@
-![Nom](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=4000&pause=2000&color=FFFFFF&background=0F172A&center=true&vCenter=true&width=900&height=110&repeat=false&lines=Gountande+KOMBATE)
-![Formation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1500&color=22D3EE&background=0F172A&center=true&vCenter=true&width=900&height=60&repeat=false&lines=Master+2+IA+%26+Big+Data+%7C+EPL-UTBM)
+![Gountande KOMBATE, data engineering, data science et IA appliquée](assets/banniere.svg)
 
-![Texte animé](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=22D3EE&width=650&lines=Bonjour%2C+je+suis+Gountande+KOMBATE+%F0%9F%91%8B;Je+transforme+les+donn%C3%A9es+en+d%C3%A9cisions;Vision+par+ordinateur+%7C+Big+Data+%7C+IA;Des+solutions+concr%C3%A8tes+pour+le+Togo)
+Étudiant en **Master 2 Intelligence Artificielle & Big Data** à l'École Polytechnique de Lomé, en partenariat avec l'UTBM (France), je construis des projets data complets : collecte, nettoyage, entrepôt de données, modèles et tableaux de bord.
 
-![Lomé](https://img.shields.io/badge/Lom%C3%A9-Togo-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Master](https://img.shields.io/badge/Master%202-IA%20%26%20Big%20Data-8b5cf6?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Ouvert](https://img.shields.io/badge/Ouvert%20aux-stages%20%26%20collaborations-10b981?style=for-the-badge)
+**Ouvert aux stages et aux collaborations** · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
 
----
+*English: Master's student in AI & Big Data (Lomé, Togo), building end-to-end data projects. Open to internships.*
 
-## 👋 À propos
+## À voir en ligne
 
-Étudiant en **Master 2 Intelligence Artificielle & Big Data** à l'École Polytechnique de Lomé, en partenariat avec l'**UTBM** (France).
-Je construis des solutions data et IA qui répondent à des problèmes concrets : inspection industrielle, logistique portuaire, prévention des inondations.
+- **[Tableau de bord hospitalier 2026](https://richkombate.github.io/hospital-dwh/)** : l'année d'un CHU fictif, avec l'affluence, les recettes, les urgences et le palmarès
+- **[Pilotage de la valeur client](https://richkombate.github.io/atlas-supply-rfm-pareto/)** : segmentation RFM, Pareto et clients à risque de départ
 
-| | |
-|---|---|
-| 🎓 **Formation** | Master IABD (EPL / UTBM) · Licence en Mathématiques (Université de Lomé) |
-| 👨‍🏫 **Expérience** | Enseignant de mathématiques, collège CSPL Karinga-Emabel (2024-2025) |
-| 🐍 **Formation suivie** | Python pour la data science (décembre 2024) |
-| 💡 **Innovation** | Participant au Crunch Innovation Time, EPL (2026) |
-| 🗣️ **Langues** | Français · Anglais (B1) · Moba · Éwé |
-| 📍 **Localisation** | Lomé, Togo |
+## Projets
 
----
+### Data engineering et BI
 
-## 🛠️ Compétences
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/richkombate/hospital-dwh"><img src="assets/hospital-dwh.png" alt="Tableau de bord du CHU Baobab Atlantique"></a>
+<h4><a href="https://github.com/richkombate/hospital-dwh">hospital-dwh</a></h4>
+Data warehouse hospitalier de bout en bout : cinq formats de fichiers et un flux Kafka, nettoyés puis réunis dans un modèle en étoile. 47 900 consultations simulées sur 2026.<br><br>
+<code>Python</code> <code>PostgreSQL</code> <code>Kafka</code> <code>MongoDB</code> <code>Metabase</code> <code>Docker</code><br><br>
+<a href="https://richkombate.github.io/hospital-dwh/">Voir la démo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/richkombate/atlas-supply-rfm-pareto"><img src="assets/atlas-supply.png" alt="Indicateurs et courbe de Pareto d'Atlas Supply"></a>
+<h4><a href="https://github.com/richkombate/atlas-supply-rfm-pareto">atlas-supply-rfm-pareto</a></h4>
+Qui sont les clients clés, lesquels vont partir, que faire ? RFM, Pareto et prédiction du churn (AUC 0,88 en validation temporelle, données synthétiques).<br><br>
+<code>Python</code> <code>scikit-learn</code> <code>PostgreSQL</code> <code>Metabase</code> <code>Docker</code> <code>Plotly</code><br><br>
+<a href="https://richkombate.github.io/atlas-supply-rfm-pareto/">Voir la démo</a>
+</td>
+</tr>
+</table>
 
-![Technologies](https://skillicons.dev/icons?i=python,flask,postgres,docker,kafka,spark,git,github,vscode&perline=9)
+### Intelligence artificielle
 
-| Domaine | Outils |
-|---|---|
-| 🤖 **Data & IA** | Python, YOLOv8, LoRA, NLLB-200 |
-| ⚡ **Big Data** | PySpark, Kafka |
-| 🗄️ **Bases de données** | PostgreSQL |
-| 🌐 **Web & BI** | Flask, Metabase |
-| 📦 **Déploiement** | Docker, Git / GitHub |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/richkombate/miagbe_traduction_eng_fr_ewe-"><img src="assets/miagbe.png" alt="Score BLEU avant et après fine-tuning"></a>
+<h4><a href="https://github.com/richkombate/miagbe_traduction_eng_fr_ewe-">MiaGbe</a></h4>
+Traducteur français, anglais et éwé, avec la voix. Fine-tuning LoRA de NLLB-200 : BLEU moyen de 22,96 à 24,20 sur FLORES-200. <b>Projet de groupe, à cinq.</b><br><br>
+<code>NLLB-200</code> <code>LoRA</code> <code>FastAPI</code> <code>React</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/richkombate/weathergrid-ai"><img src="assets/weathergrid.png" alt="Cartes de température en Bretagne par krigeage et Random Forest"></a>
+<h4><a href="https://github.com/richkombate/weathergrid-ai">weathergrid-ai</a></h4>
+Estimer la météo là où il n'y a pas de capteur. Le Random Forest réduit l'erreur de 22 % face à l'interpolation IDW (MAE de 0,50 °C contre 0,64 °C).<br><br>
+<code>scikit-learn</code> <code>LightGBM</code> <code>PyKrige</code> <code>Streamlit</code>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/richkombate/EcoVision-AI"><img src="assets/ecovision.png" alt="Bouteille annotée, puis détectée par deux modèles YOLO"></a>
+<h4><a href="https://github.com/richkombate/EcoVision-AI">EcoVision-AI</a></h4>
+Détecter et segmenter les déchets sur des photos réelles (jeu TACO). YOLO11 comparé à une méthode OpenCV, avec tests de robustesse : mAP@0.5 de 0,23 contre 0,01.<br><br>
+<code>PyTorch</code> <code>YOLO11</code> <code>OpenCV</code> <code>Streamlit</code>
+</td>
+</tr>
+</table>
 
----
+<sub>weathergrid-ai et EcoVision-AI : code sous licence MIT, © 2026 Yokoti WOMBOURE.</sub>
 
-## 🚀 Projets
+## Compétences
 
-| Projet | Description | Technologies | Lien |
-|---|---|---|---|
-| 🔩 **DefaultScanAI** | Détection automatique de défauts sur des vis par vision par ordinateur | `YOLOv8` `Python` | [Voir →](LIEN-DU-DEPOT) |
-| 🚢 **Prédicteur de trafic conteneurs** | Prototype de prévision du trafic de conteneurs du Port Autonome de Lomé | `Python` `Machine Learning` | [Voir →](LIEN-DU-DEPOT) |
-| 🌊 **WolfAlert** | Système intelligent de détection et d'alerte précoce des inondations à Lomé | `IoT` `Alerte précoce` | [Voir →](LIEN-DU-DEPOT) |
-| 📚 **Bibliothèque intelligente** | Plateforme de gestion de bibliothèque (projet de recherche TCC2220) | `Plateforme web` `Travail d'équipe` | [Voir →](LIEN-DU-DEPOT) |
+| Domaine | Outils | Utilisés dans |
+|---|---|---|
+| **Data engineering** | Python, SQL, PostgreSQL, MongoDB, Kafka, Docker | hospital-dwh, atlas-supply |
+| **BI et visualisation** | Metabase, Plotly, tableaux de bord web | hospital-dwh, atlas-supply |
+| **Machine learning** | scikit-learn, LightGBM, validation spatiale et temporelle | atlas-supply, weathergrid-ai |
+| **Deep learning** | PyTorch, YOLO, NLLB-200, LoRA | EcoVision-AI, MiaGbe |
+| **Aussi pratiqués** | PySpark, Flask, Git | |
 
----
+## Parcours
 
-## 🎯 Objectifs
+- **Master 2 IA & Big Data**, École Polytechnique de Lomé / UTBM
+- **Licence en mathématiques**, Université de Lomé
+- **Enseignant de mathématiques**, collège CSPL Karinga-Emabel (2024-2025)
+- **Crunch Innovation Time**, EPL (2026)
+- **Langues** : français, anglais (B1), moba, éwé
 
-- 🧠 Approfondir l'IA appliquée et le Big Data en conditions réelles
-- 🏗️ Construire des solutions utiles pour les entreprises et institutions togolaises
-- 🤝 Collaborer sur des projets ouverts et apprendre des autres
+## Contact
 
----
-
-## 📫 Me contacter
-
-[![Email](https://img.shields.io/badge/Email-blanckombate93%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:blanckombate93@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kombate%20Gountande-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](LIEN-LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-en%20construction-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rrichkombate)
-
-![Pied de page](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:22d3ee&height=110&section=footer)
+Lomé, Togo · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
