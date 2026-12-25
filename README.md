@@ -6,7 +6,9 @@
 
 Étudiant en **Master 2 Intelligence Artificielle & Big Data** à l'École Polytechnique de Lomé, en partenariat avec l'UTBM (France), je construis des projets data complets : collecte, nettoyage, entrepôt de données, modèles et tableaux de bord.
 
-Ouvert aussi aux stages et aux collaborations · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
+**[Voir mon portfolio en ligne](https://richkombate.github.io/)** · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
+
+Ouvert aussi aux stages et aux collaborations.
 
 *English: Master's student in AI & Big Data (Lomé, Togo), looking for a Data Scientist position, also open to Data Analyst roles and internships.*
 
@@ -85,4 +87,4 @@ Détecter et segmenter les déchets sur des photos réelles (jeu TACO). YOLO11 c
 
 ## Contact
 
-Lomé, Togo · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
+Lomé, Togo · [Portfolio](https://richkombate.github.io/) · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
