@@ -10,6 +10,7 @@
 
 - **[Tableau de bord hospitalier 2026](https://richkombate.github.io/hospital-dwh/)** : l'année d'un CHU fictif, avec l'affluence, les recettes, les urgences et le palmarès
 - **[Pilotage de la valeur client](https://richkombate.github.io/atlas-supply-rfm-pareto/)** : segmentation RFM, Pareto et clients à risque de départ
+- **[Météo entre les capteurs](https://richkombate.github.io/weathergrid-ai/)** : cinq modèles comparés sur 39 stations de Bretagne
 
 ## Projets
 
@@ -48,7 +49,8 @@ Traducteur français, anglais et éwé, avec la voix. Fine-tuning LoRA de NLLB-2
 <a href="https://github.com/richkombate/weathergrid-ai"><img src="assets/weathergrid.png" alt="Cartes de température en Bretagne par krigeage et Random Forest"></a>
 <h4><a href="https://github.com/richkombate/weathergrid-ai">weathergrid-ai</a></h4>
 Estimer la météo là où il n'y a pas de capteur. Le Random Forest réduit l'erreur de 22 % face à l'interpolation IDW (MAE de 0,50 °C contre 0,64 °C).<br><br>
-<code>scikit-learn</code> <code>LightGBM</code> <code>PyKrige</code> <code>Streamlit</code>
+<code>scikit-learn</code> <code>LightGBM</code> <code>PyKrige</code> <code>Streamlit</code><br><br>
+<a href="https://richkombate.github.io/weathergrid-ai/">Voir la démo</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/richkombate/EcoVision-AI"><img src="assets/ecovision.png" alt="Bouteille annotée, puis détectée par deux modèles YOLO"></a>
