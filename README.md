@@ -1,10 +1,14 @@
-![Gountande KOMBATE, data engineering, data science et IA appliquée](assets/banniere.svg)
+![Gountande KOMBATE. Poste recherché : Data Scientist, Data Analyst](assets/banniere.svg)
+
+# Je recherche un poste de Data Scientist
+
+### Également ouvert aux postes de Data Analyst
 
 Étudiant en **Master 2 Intelligence Artificielle & Big Data** à l'École Polytechnique de Lomé, en partenariat avec l'UTBM (France), je construis des projets data complets : collecte, nettoyage, entrepôt de données, modèles et tableaux de bord.
 
-**Ouvert aux stages et aux collaborations** · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
+Ouvert aussi aux stages et aux collaborations · [blanckombate93@gmail.com](mailto:blanckombate93@gmail.com)
 
-*English: Master's student in AI & Big Data (Lomé, Togo), building end-to-end data projects. Open to internships.*
+*English: Master's student in AI & Big Data (Lomé, Togo), looking for a Data Scientist position, also open to Data Analyst roles and internships.*
 
 ## À voir en ligne
 
@@ -65,10 +69,10 @@ Détecter et segmenter les déchets sur des photos réelles (jeu TACO). YOLO11 c
 
 | Domaine | Outils | Utilisés dans |
 |---|---|---|
-| **Data engineering** | Python, SQL, PostgreSQL, MongoDB, Kafka, Docker | hospital-dwh, atlas-supply |
-| **BI et visualisation** | Metabase, Plotly, tableaux de bord web | hospital-dwh, atlas-supply |
 | **Machine learning** | scikit-learn, LightGBM, validation spatiale et temporelle | atlas-supply, weathergrid-ai |
 | **Deep learning** | PyTorch, YOLO, NLLB-200, LoRA | EcoVision-AI, MiaGbe |
+| **BI et visualisation** | Metabase, Plotly, tableaux de bord web | hospital-dwh, atlas-supply |
+| **Data engineering** | Python, SQL, PostgreSQL, MongoDB, Kafka, Docker | hospital-dwh, atlas-supply |
 | **Aussi pratiqués** | PySpark, Flask, Git | |
 
 ## Parcours
