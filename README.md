@@ -59,8 +59,6 @@ Détecter et segmenter les déchets sur des photos réelles (jeu TACO). YOLO11 c
 </tr>
 </table>
 
-<sub>weathergrid-ai et EcoVision-AI : code sous licence MIT, © 2026 Yokoti WOMBOURE.</sub>
-
 ## Compétences
 
 | Domaine | Outils | Utilisés dans |
